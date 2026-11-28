@@ -1,9 +1,5 @@
 [
   {
-    "topic": "First Direct Image of Alien Star System",
-    "category": "exoplanets and the search for alien life"
-  },
-  {
     "topic": "Volcanoes can create lakes of molten rock",
     "category": "volcanoes and earthquakes"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "What makes diamond harder than steel?",
     "category": "the periodic table"
+  },
+  {
+    "topic": "Why does cut fruit brown? It's a chemical reaction",
+    "category": "chemical reactions in nature"
   }
 ]
