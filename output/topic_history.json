@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Can You 3D Print Food That's Edible?",
-    "category": "3D printing"
-  },
-  {
     "topic": "Galactic Cannibalism: Do Galaxy Collisions Create New Stars?",
     "category": "galaxies and star clusters"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why does a giant ship not sink?",
     "category": "buoyancy and why things float"
+  },
+  {
+    "topic": "Do pigs eat plastic? The surprising truth",
+    "category": "farm animals"
   }
 ]
