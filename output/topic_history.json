@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Volcanoes can create lakes of molten rock",
-    "category": "volcanoes and earthquakes"
-  },
-  {
     "topic": "Can You 3D Print Food That's Edible?",
     "category": "3D printing"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why does cut fruit brown? It's a chemical reaction",
     "category": "chemical reactions in nature"
+  },
+  {
+    "topic": "Why does a giant ship not sink?",
+    "category": "buoyancy and why things float"
   }
 ]
