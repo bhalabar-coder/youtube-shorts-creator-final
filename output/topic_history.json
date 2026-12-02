@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Sapphires were actually created through Meteorites",
-    "category": "gemstones and minerals"
-  },
-  {
     "topic": "The Space Station's Water Supply is 90% Recycled",
     "category": "astronauts and life in space"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Can sprinters outrun jets? The speed battle",
     "category": "the world's fastest sports"
+  },
+  {
+    "topic": "Can robot arms ever beat human dexterity?",
+    "category": "robots in daily life"
   }
 ]
