@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Glowing Fungi Light the Way for Forest Creatures",
-    "category": "chemical reactions in nature"
-  },
-  {
     "topic": "Sumatran Rhino's Last Stand: Is It Too Late to Save the Species?",
     "category": "endangered species"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Were pirate maps actually as accurate as legends?",
     "category": "pirates and sailing ships"
+  },
+  {
+    "topic": "Can a freight train carry more than a plane?",
+    "category": "trains and railways"
   }
 ]
