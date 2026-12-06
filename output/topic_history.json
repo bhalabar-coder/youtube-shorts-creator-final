@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Sumatran Rhino's Last Stand: Is It Too Late to Save the Species?",
-    "category": "endangered species"
-  },
-  {
     "topic": "Do Your Muscles Really Remember Past Injury?",
     "category": "how muscles work"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Can a freight train carry more than a plane?",
     "category": "trains and railways"
+  },
+  {
+    "topic": "Can you find a continent that actually floats?",
+    "category": "geography and world records"
   }
 ]
