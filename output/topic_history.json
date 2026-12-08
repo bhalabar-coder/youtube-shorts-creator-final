@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What's the World's Busiest Satellite: Is It You?",
-    "category": "satellites and GPS"
-  },
-  {
     "topic": "What's the Real Story Behind the 'Lost' Constellation, Epsilon Sculptoris?",
     "category": "constellations and star myths"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Did Egyptians really use ramps to build the Pyramids?",
     "category": "history and ancient civilizations"
+  },
+  {
+    "topic": "How does static electricity jump across air?",
+    "category": "how electricity works"
   }
 ]
