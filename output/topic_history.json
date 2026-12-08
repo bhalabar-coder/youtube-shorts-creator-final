@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What's the Real Story Behind the 'Lost' Constellation, Epsilon Sculptoris?",
-    "category": "constellations and star myths"
-  },
-  {
     "topic": "The weird physics behind car spoilers",
     "category": "how cars work"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "How does static electricity jump across air?",
     "category": "how electricity works"
+  },
+  {
+    "topic": "Why does a spinning baseball bend sideways?",
+    "category": "the physics of a curveball"
   }
 ]
