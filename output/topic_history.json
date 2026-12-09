@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The weird physics behind car spoilers",
-    "category": "how cars work"
-  },
-  {
     "topic": "How do pigments make you see different colors",
     "category": "the science of color"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why does a spinning baseball bend sideways?",
     "category": "the physics of a curveball"
+  },
+  {
+    "topic": "Tornadoes: How powerful is the spinning monster?",
+    "category": "weather and natural phenomena"
   }
 ]
