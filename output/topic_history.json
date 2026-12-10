@@ -1,9 +1,5 @@
 [
   {
-    "topic": "How do pigments make you see different colors",
-    "category": "the science of color"
-  },
-  {
     "topic": "Galaxy Cannibalism: Do Galaxy Collisions Create New Stars?",
     "category": "space and astronomy"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Tornadoes: How powerful is the spinning monster?",
     "category": "weather and natural phenomena"
+  },
+  {
+    "topic": "Can we really see constellations from Mars?",
+    "category": "constellations and star myths"
   }
 ]
