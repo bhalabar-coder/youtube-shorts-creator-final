@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Galaxy Cannibalism: Do Galaxy Collisions Create New Stars?",
-    "category": "space and astronomy"
-  },
-  {
     "topic": "Venus' Rotation is the Slowest in Our Solar System",
     "category": "planets and moons"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Can we really see constellations from Mars?",
     "category": "constellations and star myths"
+  },
+  {
+    "topic": "Is your brain actually awake while you sleep?",
+    "category": "sleep and dreams"
   }
 ]
