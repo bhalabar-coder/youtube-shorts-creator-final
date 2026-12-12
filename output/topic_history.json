@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Venus' Rotation is the Slowest in Our Solar System",
-    "category": "planets and moons"
-  },
-  {
     "topic": "Skeletal System Secrets: What Happens When Bones Disappear",
     "category": "the skeletal system"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Is your brain actually awake while you sleep?",
     "category": "sleep and dreams"
+  },
+  {
+    "topic": "Dinosaurs died from fire, not just asteroid impact?",
+    "category": "how dinosaurs went extinct"
   }
 ]
