@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Skeletal System Secrets: What Happens When Bones Disappear",
-    "category": "the skeletal system"
-  },
-  {
     "topic": "How Electricity is Harnessed from the Ocean",
     "category": "how electricity works"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Dinosaurs died from fire, not just asteroid impact?",
     "category": "how dinosaurs went extinct"
+  },
+  {
+    "topic": "Which creature travels the farthest on Earth?",
+    "category": "migratory animals"
   }
 ]
