@@ -1,9 +1,5 @@
 [
   {
-    "topic": "How Electricity is Harnessed from the Ocean",
-    "category": "how electricity works"
-  },
-  {
     "topic": "Robots Can Learn by Watching Human Emotions",
     "category": "humanoid robots"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Which creature travels the farthest on Earth?",
     "category": "migratory animals"
+  },
+  {
+    "topic": "How powerful are those cosmic light storms?",
+    "category": "the northern lights"
   }
 ]
