@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The World's Largest Hurricane: What's the Deepest Low?",
-    "category": "hurricanes and typhoons"
-  },
-  {
     "topic": "The Secret Language Spoken on Space Stations",
     "category": "space stations"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why did Egyptians remove the mummy's brain?",
     "category": "ancient egypt"
+  },
+  {
+    "topic": "Can axolotls regrow lost body parts?",
+    "category": "animal babies"
   }
 ]
