@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Durian Fruit: World's Stinkiest and Most Lovable Food",
-    "category": "unusual foods around the world"
-  },
-  {
     "topic": "Why Do Sun Dogs Occur During Thunderstorms",
     "category": "weather and natural phenomena"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Boron: Element that can dissolve everything?",
     "category": "the periodic table"
+  },
+  {
+    "topic": "What is the wildest time zone shift possible?",
+    "category": "time zones"
   }
 ]
