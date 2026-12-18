@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Mothman: The Mysterious Creature with a 60-Year History",
-    "category": "legendary creatures"
-  },
-  {
     "topic": "The Impossible Five-Point Star Optical Illusion",
     "category": "optical illusions"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Static shocks: why does your hair stand up?",
     "category": "static electricity"
+  },
+  {
+    "topic": "Pompeii: Lava or gas killed these Romans?",
+    "category": "famous volcanic eruptions in history"
   }
 ]
