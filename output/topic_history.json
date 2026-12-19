@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Impossible Five-Point Star Optical Illusion",
-    "category": "optical illusions"
-  },
-  {
     "topic": "Mystery of Fast Radio Bursts: Are They Aliens?",
     "category": "space and astronomy"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Pompeii: Lava or gas killed these Romans?",
     "category": "famous volcanic eruptions in history"
+  },
+  {
+    "topic": "Why do some foul foods taste great?",
+    "category": "taste and smell science"
   }
 ]
