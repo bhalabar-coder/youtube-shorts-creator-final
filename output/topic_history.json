@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Mystery of Fast Radio Bursts: Are They Aliens?",
-    "category": "space and astronomy"
-  },
-  {
     "topic": "Ancient Egyptian Tombs Have Hidden Chambers",
     "category": "caves and underground wonders"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why do some foul foods taste great?",
     "category": "taste and smell science"
+  },
+  {
+    "topic": "How fast can a child's mind grow?",
+    "category": "human growth and development"
   }
 ]
