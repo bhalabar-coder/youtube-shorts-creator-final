@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Mind-Controlled Robot: What's Possible?",
-    "category": "robots and technology"
-  },
-  {
     "topic": "Which Volcano is Home to a Lava Lake?",
     "category": "volcanic islands"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Can sound waves actually shatter glass?",
     "category": "sound waves and music science"
+  },
+  {
+    "topic": "Fermented shark smells awful, but why?",
+    "category": "unusual foods around the world"
   }
 ]
