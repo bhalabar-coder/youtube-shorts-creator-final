@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Which Volcano is Home to a Lava Lake?",
-    "category": "volcanic islands"
-  },
-  {
     "topic": "Mysterious Glyphs in Medieval Illuminated Manuscripts",
     "category": "the history of writing"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Fermented shark smells awful, but why?",
     "category": "unusual foods around the world"
+  },
+  {
+    "topic": "Did knights really wear heavy armor all day?",
+    "category": "medieval castles and knights"
   }
 ]
