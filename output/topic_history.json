@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Mysterious Glyphs in Medieval Illuminated Manuscripts",
-    "category": "the history of writing"
-  },
-  {
     "topic": "The Event Horizon of a Black Hole is Not a Surface",
     "category": "black holes and neutron stars"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Did knights really wear heavy armor all day?",
     "category": "medieval castles and knights"
+  },
+  {
+    "topic": "How many colors can your eye actually see?",
+    "category": "the five senses"
   }
 ]
