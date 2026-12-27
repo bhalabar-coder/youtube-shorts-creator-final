@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What Was the Most Valuable Viking Trade Item?",
-    "category": "the vikings"
-  },
-  {
     "topic": "What Would Happen if You Put a Car in Water",
     "category": "buoyancy and why things float"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "What did dinosaurs truly eat? Unbelievable diets",
     "category": "dinosaurs and prehistoric life"
+  },
+  {
+    "topic": "What makes a deadly rogue wave appear?",
+    "category": "tides and ocean currents"
   }
 ]
