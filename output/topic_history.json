@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Why Do Soap Bubbles Burst?",
-    "category": "acids and bases"
-  },
-  {
     "topic": "The Weirdest Compound in the Periodic Table is",
     "category": "the periodic table"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Do your eyes move without your instruction?",
     "category": "how the eye sees"
+  },
+  {
+    "topic": "Can magnets crush cars? See the ultimate force",
+    "category": "magnets and magnetism"
   }
 ]
