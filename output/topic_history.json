@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Color of the Aurora Borealis is not a single color",
-    "category": "the science of color"
-  },
-  {
     "topic": "Comparing Dinosaur and Bird Eggshells",
     "category": "dinosaur eggs and babies"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "One tiny fossil tells a massive story",
     "category": "fossils and fossil hunting"
+  },
+  {
+    "topic": "Why do volcanoes sometimes \"sweat\"?",
+    "category": "volcanoes and earthquakes"
   }
 ]
