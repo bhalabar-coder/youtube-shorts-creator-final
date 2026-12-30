@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Comparing Dinosaur and Bird Eggshells",
-    "category": "dinosaur eggs and babies"
-  },
-  {
     "topic": "What's the difference between the Northern and Southern Lights?",
     "category": "the northern lights"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "Why do volcanoes sometimes \"sweat\"?",
     "category": "volcanoes and earthquakes"
+  },
+  {
+    "topic": "What lies at the bottom of the Mariana Trench?",
+    "category": "submarines and deep sea exploration"
   }
 ]
