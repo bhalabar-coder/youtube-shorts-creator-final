@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What's the difference between the Northern and Southern Lights?",
-    "category": "the northern lights"
-  },
-  {
     "topic": "Seals Can Drink Saltwater Thanks to a Special Gland",
     "category": "arctic animal adaptations"
   },
@@ -798,5 +794,9 @@
   {
     "topic": "What lies at the bottom of the Mariana Trench?",
     "category": "submarines and deep sea exploration"
+  },
+  {
+    "topic": "Ancient maps mistook a sea for a continent?",
+    "category": "the history of maps"
   }
 ]
